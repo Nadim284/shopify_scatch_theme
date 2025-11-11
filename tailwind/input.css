@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.container {
+  @apply mx-auto px-4;
+}
+
+.rrf-top-bar a{
+    @apply underline font-bold;
+}
